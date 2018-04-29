@@ -1,2 +1,1 @@
 Welcome to the MaidStore_Exercise wiki!
-7a44c7d7945e8f3ab3f3a28eec586155cec703c0
